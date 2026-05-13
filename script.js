@@ -1,3 +1,4 @@
+async function buscarCep() {
 const cep = document.getElementById('cep').value;
 const resultado = document.getElementById('resultado');
 
@@ -13,7 +14,7 @@ const url = `https://viacep.com.br/ws/${cep}/json/`
 const resposta = await fetch(url);
 const dados = await resposta.json();
 
-
+}
 
 
 btnBuscar.addEventListener('click', realizarBusca);
